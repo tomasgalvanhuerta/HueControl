@@ -4,13 +4,14 @@ use serde_json::{error, from_str, to_string};
 #[derive(Serialize, Deserialize, Debug)]
 pub struct HueBridge {
     pub id: String,
+    #[serde(rename = "internalipaddress")]
     pub ip_address: String,
     pub port: u16,
 }
 
 impl HueBridge {
     pub fn from_json(pay_load: String) -> Result<Vec<HueBridge>, error::Error> {
-        let deserialize: Vec<HueBridge> = from_str(&pay_load)?;
+        let bridges: Vec<HueBridge> = from_str(&pay_load)?;
         Ok(deserialize)
     }
 

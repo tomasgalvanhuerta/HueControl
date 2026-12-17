@@ -2,4 +2,5 @@
 pub enum TableWrapperError {
     CouldNotCreateTable,
     CouldNotFindToken,
+    NoTable,
 }

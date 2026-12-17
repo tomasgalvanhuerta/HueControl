@@ -44,6 +44,9 @@ impl Persistence {
         // Does not belong here
         // Crash safer
         let read_tables = self.table_wrapper.read_table();
+        if let Err(error) = &read_tables {
+            println!("Error reading tokens: {}", error);
+        }
         let single_token = read_tables
             .into_iter()
             .next()

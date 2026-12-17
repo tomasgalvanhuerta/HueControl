@@ -32,7 +32,7 @@ impl Discovery {
                 }
             }
             Err(error) => {
-                print!("Error found fetching Hue Bridge {:?}", error);
+                print!("Error finding Hue Bridge {:?}", error);
                 Self::Searching(client)
             }
         }
