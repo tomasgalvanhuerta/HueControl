@@ -40,10 +40,6 @@ impl RootController {
         Self::request_auth_token(first_bridge);
     }
 
-    fn discrover_bridge(&self) {
-        self.discrover_bridge();
-    }
-
     pub fn with_token(auth_token: AuthToken) {
         println!("With token {:?}, I WILL DO SOMETHING!!! SOOON!", auth_token);
         // Connect with hue bridge to change color

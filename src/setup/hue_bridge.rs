@@ -12,7 +12,7 @@ pub struct HueBridge {
 impl HueBridge {
     pub fn from_json(pay_load: String) -> Result<Vec<HueBridge>, error::Error> {
         let bridges: Vec<HueBridge> = from_str(&pay_load)?;
-        Ok(deserialize)
+        Ok(bridges)
     }
 
     pub fn to_json(&self) -> Result<String, error::Error> {
